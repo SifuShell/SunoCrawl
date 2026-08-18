@@ -1,0 +1,9 @@
+# archive output - tens of GB of audio, never commit
+out/
+# internal bookkeeping (resume state)
+.state/
+
+# playwright persistent browser profile: contains live session cookies
+.auth/
+node_modules/
+*.log

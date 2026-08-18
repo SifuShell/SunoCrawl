@@ -1,0 +1,40 @@
+{
+  "name": "song-archiver",
+  "version": "1.0.0",
+  "description": "Archive your own AI-generated songs and their creation metadata as plain files on disk. Interoperates with Suno accounts.",
+  "type": "module",
+  "license": "MIT",
+  "author": "SifuShell",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/SifuShell/SunoCrawl.git"
+  },
+  "bugs": { "url": "https://github.com/SifuShell/SunoCrawl/issues" },
+  "homepage": "https://github.com/SifuShell/SunoCrawl#readme",
+  "keywords": ["archive", "backup", "music", "ai-music", "metadata", "data-portability"],
+  "engines": { "node": ">=22.5.0" },
+  "bin": { "song-archiver": "bin/archiver.mjs" },
+  "files": ["bin", "src", "README.md", "LICENSE"],
+  "scripts": {
+    "setup": "playwright install chromium",
+    "cli": "node bin/archiver.mjs",
+    "login": "node bin/archiver.mjs login",
+    "crawl": "node bin/archiver.mjs crawl",
+    "estimate": "node bin/archiver.mjs estimate",
+    "fetch": "node bin/archiver.mjs fetch",
+    "status": "node bin/archiver.mjs status",
+    "verify": "node bin/archiver.mjs verify",
+    "tag": "node bin/archiver.mjs tag",
+    "rename": "node bin/archiver.mjs rename",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "node-id3": "^0.2.9",
+    "playwright": "^1.49.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
